@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Experiment outputs
+experiments/
+
+# Temporary
+tmp/
+*.log
+
+# ML artifacts
+*.pt
+*.pth
+*.ckpt
+wandb/
+
+# Cached data (auto-generated on first run)
+data/*.pkl
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
